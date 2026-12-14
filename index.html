@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jukpo</title>
+    <meta
+      name="description"
+      content="Jukpo is a local-first, end-to-end encrypted collaborative notes app with a self-hosted Postgres server. Coming soon."
+    />
+    <meta name="theme-color" content="#fffcef" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#100e0c" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="brand">
+        <div class="brand-lockup">
+          <div class="brand-tile" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 128 128" fill="none">
+              <clipPath id="nib-silhouette">
+                <path
+                  d="M-18 -34H18L31 -8C32.5 -5 32.2 -1.2 30 1.4L0 42L-30 1.4C-32.2 -1.2 -32.5 -5 -31 -8L-18 -34Z"
+                />
+              </clipPath>
+              <g transform="translate(61.64, 65.18) rotate(32) scale(1.18)">
+                <path
+                  d="M-18 -34H18L31 -8C32.5 -5 32.2 -1.2 30 1.4L0 42L-30 1.4C-32.2 -1.2 -32.5 -5 -31 -8L-18 -34Z"
+                  fill="var(--nib-fill)"
+                  stroke="var(--nib-gold)"
+                  stroke-width="5.2"
+                  stroke-linejoin="round"
+                />
+                <circle cx="0" cy="-2" r="7" fill="var(--nib-gold)" />
+                <rect
+                  x="-2.6"
+                  y="3"
+                  width="5.2"
+                  height="39"
+                  fill="var(--nib-gold)"
+                  clip-path="url(#nib-silhouette)"
+                />
+              </g>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">JUKPO</span>
+            <span class="brand-sub">Coming soon</span>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <h1>Encrypted notes on your own server.</h1>
+        <p class="intro">
+          Jukpo is a local-first collaborative notes app. Your devices keep a full local copy of your notes and sync
+          through a Postgres server you run yourself.
+        </p>
+        <p class="status">The app is in active development and not ready for public release yet.</p>
+
+        <dl class="specs">
+          <div class="spec-row">
+            <dt>Encryption</dt>
+            <dd>
+              Each device encrypts notes and attachments before sync. The server orders changes and keeps history
+              without reading them.
+            </dd>
+          </div>
+          <div class="spec-row">
+            <dt>Spaces</dt>
+            <dd>
+              Notes live inside named Spaces. Each Space has its own encryption key and sharing permissions.
+            </dd>
+          </div>
+          <div class="spec-row">
+            <dt>Devices</dt>
+            <dd>
+              One codebase for desktop and mobile. Edits save locally and sync when a device reconnects.
+            </dd>
+          </div>
+          <div class="spec-row">
+            <dt>Server</dt>
+            <dd>
+              Self-hosted Node and Postgres. An admin sets up the server and invites users with single-use links.
+            </dd>
+          </div>
+        </dl>
+      </main>
+
+      <footer class="site-footer">
+        <a href="https://github.com/jukpodotcom/jukpo">Source on GitHub</a>
+        <span class="domain">jukpo.com</span>
+      </footer>
+    </div>
+  </body>
+</html>
